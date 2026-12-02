@@ -1,0 +1,18 @@
+{
+  "name": "panda3d",
+  "version": "1.0.0",
+  "title": "مكتبة panda3d للغة APL",
+  "description": "محرك رسوميات ثلاثي الأبعاد. كلمات عربية للغة APL تلف حزمة panda3d.",
+  "entry": "panda3d_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "panda3d"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "panda3d"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-panda3d"
+}
